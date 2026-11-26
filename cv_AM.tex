@@ -17,10 +17,10 @@
 % ── Page geometry ──
 \geometry{
   a4paper,
-  top=2.2cm,
-  bottom=2.2cm,
-  left=2.6cm,
-  right=2.6cm
+  top=2.1cm,
+  bottom=2.1cm,
+  left=2.5cm,
+  right=2.5cm
 }
 
 % ── Colors ──
@@ -28,7 +28,6 @@
 \definecolor{inklight}{HTML}{5a5550}
 \definecolor{inkfaint}{HTML}{9a9590}
 \definecolor{accent}{HTML}{8b3a2a}
-
 
 \color{ink}
 
@@ -47,15 +46,15 @@
 
 % ── Section styling ──
 \titleformat{\section}
-  {\sans\fontsize{7}{9}\selectfont\color{accent}}
+  {\sans\fontsize{7.5}{9.5}\selectfont\bfseries\color{accent}}
   {}{0em}{\MakeUppercase}
-  [\vspace{2pt}{\color[HTML]{ddd8d0}\hrule height 0.4pt}\vspace{4pt}]
-\titlespacing{\section}{0pt}{16pt}{5pt}
+  [\vspace{2pt}{\color[HTML]{ddd8d0}\hrule height 0.5pt}\vspace{4pt}]
+\titlespacing{\section}{0pt}{14pt}{5pt}
 
 % ── List styling ──
 \setlist[itemize]{
   leftmargin=0pt,
-  itemsep=3pt,
+  itemsep=4pt,
   parsep=0pt,
   topsep=2pt,
   label={}
@@ -63,13 +62,13 @@
 
 % ── Year label ──
 \newcommand{\cvyear}[1]{%
-  {\sans\fontsize{7.5}{9}\selectfont\color{inkfaint}#1}%
+  {\sans\fontsize{7.5}{9.5}\selectfont\color{inkfaint}#1}%
 }
 
-% ── Entry with right-aligned year ──
+% ── Entry with top-aligned right-hand date/venue ──
 \newcommand{\cventry}[2]{%
   \noindent
-  \begin{tabularx}{\textwidth}{@{}X@{\hspace{1em}}r@{}}
+  \begin{tabularx}{\textwidth}{@{}X@{\hspace{1.2em}}r@{}}
     #1 & \cvyear{#2}
   \end{tabularx}\vspace{1pt}%
 }
@@ -83,188 +82,102 @@
 \begin{tabularx}{\textwidth}{@{}X@{}r@{}}
   {\fontsize{28}{30}\selectfont Arieda Mu\c{c}o} &
   \begin{minipage}[b]{5.8cm}\raggedleft
-    {\sans\fontsize{7.5}{12}\selectfont\color{inklight}
+    {\sans\fontsize{7.5}{11.5}\selectfont\color{inklight}
     \href{https://ariedamuco.github.io}{ariedamuco.github.io}\\
     \href{https://orcid.org/0000-0001-9714-8498}{orcid.org/0000-0001-9714-8498}\\
     \href{https://github.com/ariedamuco}{github.com/ariedamuco}\\
-    \href{mailto:arieda.muco@gmail.com}{arieda.muco@gmail.com}\\
-
+    \href{mailto:arieda.muco@wu.ac.at}{arieda.muco@wu.ac.at}
     }
   \end{minipage}
 \end{tabularx}
 
-\vspace{3pt}
+\vspace{4pt}
 {\color[HTML]{ddd8d0}\hrule height 0.6pt}
-\vspace{5pt}
-%{\sans\fontsize{7.5}{9}\selectfont\color{inkfaint}
-%ECONOMIST\quad·\quad
-%POLITICAL ECONOMY · ECONOMIC HISTORY · LAW \& ECONOMICS
-%}
-\vspace{14pt}
+\vspace{10pt}
 
 % ══════════════════════════════════════════
 \section{Fields of Research}
 % ══════════════════════════════════════════
 
-{\small Political economy, economic history, law and economics, development economics, NLP \& text-as-data methods}
+{\small Applied microeconomics,  political economy, economic history, industrial organization, organizational economics}
 
 % ══════════════════════════════════════════
 \section{Professional Experience}
 % ══════════════════════════════════════════
-%\cventry{\textit{Consultant}, Research, Policy and Law (RePLeX)}{2025 - }
-\cventry{\textit{Project Staff - Big Structural Change, FWF funding}, Vienna University of Economics and Business}{2026}
-\cventry{\textit{Visiting Researcher}, Vienna University of Economics and Business}{2026}
-\cventry{\textit{Assistant Professor of Economics}, Central European University, Vienna}{2017 - 202x}
-\cventry{\textit{Research Affiliate}, Democracy Institute, Budapest}{2024}
 
+\cventry{\textit{Project Staff — FWF Funding}, Vienna University of Economics and Business}{2026}
+\cventry{\textit{Visiting Researcher}, Vienna University of Economics and Business}{2026}
+\cventry{\textit{Assistant Professor of Economics}, Central European University, Vienna}{2017--2025}
+\cventry{\textit{Research Affiliate}, Democracy Institute, Budapest}{2024}
 
 % ══════════════════════════════════════════
 \section{Education}
 % ══════════════════════════════════════════
 
-\cventry{\textit{PhD in Economics}, Stockholm School of Economics}{2011 – 2017}
-\cventry{\textit{Visiting PhD Student}, CEMFI, Spain}{2012 – 2014}
-\cventry{\textit{M.Phil in Economics}, Tor Vergata, Italy}{2010 – 2011}
-\cventry{\textit{M.Sc. European Economy and Business Law} (Summa Cum Laude), Tor Vergata, Italy}{2008 – 2010}
-\cventry{\textit{B.A. in Economics and Business}, Tor Vergata, Italy}{2003 – 2007}
+\cventry{\textit{PhD in Economics}, Stockholm School of Economics}{2011--2017}
+\cventry{\textit{Visiting PhD Student}, CEMFI, Spain}{2012--2014}
+\cventry{\textit{M.Phil. in Economics}, Tor Vergata, Italy}{2010--2011}
+\cventry{\textit{M.Sc. European Economy and Business Law} (Summa Cum Laude), Tor Vergata, Italy}{2008--2010}
+\cventry{\textit{B.A. in Economics and Business}, Tor Vergata, Italy}{2003--2007}
 
 % ══════════════════════════════════════════
-\section{Publications }
+\section{Publications}
 % ══════════════════════════════════════════
 
 \begin{itemize}
-
-
+\item \cventry{%
+  \href{https://osf.io/c678u/}{Indirect Savings from Public Procurement Centralization}\\
+  {\small\color{inklight}\textbf{American Economic Journal: Economic Policy}}\\
+  {\small\color{inklight}with Clarissa Lotti (LEAR), Giancarlo Spagnolo (University of Rome Tor Vergata), Tommaso Valletti (Imperial College London)}%
+}{2024}
 
 \item \cventry{%
-  \href{https://osf.io/c678u/}{Indirect Savings from Public Procurement Centralization}\\[-2pt]
-  {\small\color{inklight}\textbf{American Economic Journal: Economic Policy} } \\[-2pt]
-  {\small\color{inklight} with Clarissa Lotti (LEAR), Giancarlo Spagnolo (University of Rome Tor Vergata), Tommaso Valletti (Imperial College London)}
-}{2024}\\
-
-\item \cventry{%
-
-  \href{https://www.sciencedirect.com/science/article/pii/S0167268125000174}{The Politician, the Party, and the President: How Do Political Scandals Propagate Across the Party Network?}\\[-2pt]
-  {\small\color{inklight}\textbf{Journal of Economic Behavior \& Organization}}
+  \href{https://www.sciencedirect.com/science/article/pii/S0167268125000174}{The Politician, the Party, and the President: How Do Political Scandals Propagate Across the Party Network?}\\
+  {\small\color{inklight}\textbf{Journal of Economic Behavior \& Organization}}%
 }{2025}
-
-
-
 \end{itemize}
 
-
-\section{ Working Papers}
+% ══════════════════════════════════════════
+\section{Working Papers}
 % ══════════════════════════════════════════
 
 \begin{itemize}
-
 \item \cventry{%
-  \href{https://www.ifo.de/DocDL/cesifo1_wp12873.pdf}{Legal Threats and Online Dissent: Evidence from Social Media Regulation in Turkey}\\[-2pt]
-
-    {\small\color{inklight} with Arvind Magesan (University of Calgary) and Juan S. Morales (Wilfrid Laurier University)}\\
-    
-  {\small\color{inklight}Submitted} 
-
-}{2026} 
-
-
-\item \cventry{%
-  \href{https://osf.io/preprints/socarxiv/cftvk_v2}{Automated Corruption Measurement and Electoral Cycles: Evidence from Brazil}\\[-2pt]
-  {\small\color{inklight}Submitted}
+  \href{https://www.ifo.de/DocDL/cesifo1_wp12873.pdf}{Legal Threats and Online Dissent: Evidence from Social Media Regulation in Turkey}\\
+  {\small\color{inklight}with Arvind Magesan (University of Calgary) and Juan S. Morales (Wilfrid Laurier University)}\\
+  {\small\color{inklight}Under Review}%
 }{2026}
 
-
-
-
+\item \cventry{%
+  \href{https://osf.io/preprints/socarxiv/cftvk_v2}{Automated Corruption Measurement and Electoral Cycles: Evidence from Brazil}\\
+  {\small\color{inklight}Under Review}%
+}{2026}
 \end{itemize}
-
-\newpage
 
 % ══════════════════════════════════════════
 \section{Selected Work in Progress}
 % ══════════════════════════════════════════
 
 \begin{itemize}
+\item \textit{The Xerox Effect: Communication Technology and Political Change in Autocracy}\\
+  {\small\color{inklight}with Marton Fleck (CEU)}
 
 \item \textit{Corruption, Intimidation and Whistleblowing: Empirical Approach}\\
- 
-\item \textit{The Xerox Effect: Communication Technologies and Political Actions in Autocracy}\\
-  {\small\color{inklight}with Marton Fleck (RBB Economics)}
-  
-%\item \textit{Barriers at the Door: Access to Legal Advice in Employment Disputes}
+  {\small\color{inklight}solo authored}
 
-\item \textit{Unintended Consequences of Legislation}\\
-  {\small\color{inklight}with Oliver Kiss (CEU)}
+\item \textit{Political Narratives}\\
+  {\small\color{inklight}with Melis Kartal (WU)}
 
+\item \textit{Vagueness and Mismatched Committees}\\
+  {\small\color{inklight}with Vera Tr\"{o}ger (University of Hamburg)}
+
+\item \textit{When Corruption Is Revealed: Gender and Electoral Consequences in Brazil}\\
+  {\small\color{inklight}with Federica Braccioli (WU) and Sara Hoxha (WU)}
 
 \item \textit{Migration Waves and Political Tides: European Guest-Worker Routes and Electoral Outcomes}\\
-  {\small\color{inklight}with Philipp Hilmbauer-Hofmarcher (CEU) and Ricardo Pique (Texas A \&M)}
-
+  {\small\color{inklight}with Philipp Hilmbauer-Hofmarcher (CEU) and Ricardo Pique (Texas A\&M)}
 \end{itemize}
 
-% ══════════════════════════════════════════
-\section{Teaching}
-% ══════════════════════════════════════════
-
-\begin{itemize}
-\item \cventry{Certified Carpentries Instructor}{2019}
-\item \cventry{Machine Learning for Natural Language Processing (PhD, MA)}{CEU, 2021–2024}
-\item \cventry{Machine Learning for NLP: Deep Learning  (PhD, MA)}{CEU, 2022}
-\item \cventry{Empirical Political Economy (PhD, MA)}{CEU, 2018–2023}
-\item \cventry{Empirical Research (PhD)}{CEU, 2019, 2023}
-\item \cventry{Text Analysis with Python (PhD, MA)}{CEU, 2019}
-\item \cventry{Coding with Python: Programming, Visualization \& Text Analysis  (MSc)}{CEU, 2019–2024}
-\item \cventry{Introduction to Python (MSc)}{CEU, 2021–2024}
-\item \cventry{Econometrics 2, Causal Inference, (MA)}{CEU, 2018–2024}
-\item \cventry{Time Series Econometrics (MA)}{Stockholm School of Economics, 2012, 2014}
-\item \cventry{Introduction to Microeconomics (BA)}{Stockholm School of Economics, 2012}
-
-\end{itemize}
-
-% ══════════════════════════════════════════
-\section{Presentations}
-% ══════════════════════════════════════════
-
-\begin{itemize}
-\item \textbf{Seminars:} KSE (2026), Newcastle University (2026), Bilkent  University  (2025), CERGE-EI Prague (2024), Aix-Marseille School of Economics - AMSE (2024), Linnaeus University (2024), Department of Economics at Vienna University of Economics and Business  (2023), Institute
-for Markets and Strategy at Vienna University of Economics and Business  (2023), Center
-for Economic and Regional Studies Budapest  (2023); University of Linz (2023), Bocconi (2020), Collegio Carlo Alberto (2020); MTA-KTI Budapest (2019); JRC Ispra (2019), LMU Munich (2018), IMT Lucca (2018), SSE Riga (2018), University of Vienna (2017), University Autonoma of Barcelona (2017), University of Barcelona (2017),  University of Alicante (2017), CEU (2017); HEC-Montr\'eal (2017), UCL (2016),  SSE (2016),  IFN Stockholm (2016),  Gothenburg (2016),  IIES (2016),  Max Plank Institute Munich (2016), SITE-Stockholm (2016), CEMFI (2014–2015)
-
-\item \textbf{Conferences \& Workshops:} BSE Summer Forum (2026),  Spagnolo Workshop (2026), Vienna Behavioral Circle (2026), EEA Rotterdam (2024), Women in Political Economy Warwick–St Andrews  (2024), Workshop Economic History - Uppsala  (2024), Economics of Media Bias Cologne  (2024),  Workshop on Historical Mechanisms of Persistence - Vienna (2024),  Baltic Economic Conference (2024), Econometric Society Winter (2024, cancelled–visa), CESifo/ifo Junior Workshop on Big Data (2023), Democratic Backsliding and Electoral Autocracies -- Site Stockholm (2023), EEA - Barcelona (2023), Baltic Conference (2023), CenEA (2023), Evidence Based Policy IHS Vienna (2022), Political Economy of Finance Chicago Booth, EBRD Kiev (2019), Workshop on Labor Economics Vienna (2018), SIOE Columbia (2017), Enter Jamboree UCL (2017), IPWSD Columbia University (2016), Enter Jamboree Carlos III  (2016), ASWEDE Gothenburg (2016), SUDSWEc, Stockholm (2016), Winter Meetings of the Econometric Society  (2016), Simposio de la Asociacion Espa\~{n}ola de Economia -Bilbao (2016), SITE Fighting Corruption Stockholm (2015)
-\end{itemize}
-
-% ══════════════════════════════════════════
-\section{Workshops \& Summer Schools }
-% ══════════════════════════════════════════
-
-\begin{itemize}
-\item \cventry{From Messy Documents to Structured Data: Text Processing \& Analysis with Python}{Workshops for Ukraine, 2026}
-\item \cventry{ Data Sources and Methods for Research and Policy
-Analysis}{FROGEE training workshop, 2023}
-\item \cventry{Stata and Git workshop for Economists, 2020}{EEA Workshop, 2020}
-\item \cventry{Text Analysis with Python for Research Professionals}{Chicago Booth, 2020}
-\item \cventry{Big Data — Graduate Summer Course}{UAB Barcelona, 2017}
-\end{itemize}
-
-
-% ══════════════════════════════════════════
-\section{Selected Writing }
-% ══════════════════════════════════════════
-
-\begin{itemize}
-\item \href{https://medium.com/codex}{Overleaf + Git Integration: A Practical Guide}, \textit{CodeX}, 2024
-\item \href{https://towardsdatascience.com}{Event Study Designs: A Beginner's Guide}, \textit{Towards Data Science}, 2024
-\item \href{https://medium.com/train-your-coauthor/the-case-against-stata-5954ace8ab79}{ The Case Against Stata for Data Analysis}, \textit{Train Your Coauthor}, 2024
-\item  \href{https://medium.com/train-your-coauthor/how-to-improve-your-stata-code-671ca190e3bf }{Tips to Improve Your Stata Code} \textit{Train Your Coauthor}, 2024
-\item \href{https://medium.com/ceu-economic-threads/coding-what-not-to-do-best-practices-for-data-scraping-and-conversion-e7a07a7bddf8 }{What Goes Wrong Before Text Analysis Starts}, \textit{CEU Threads}, 2024
-
-\section{Software}
-
-\item \href{https://github.com/ariedamuco/stata-rmaccents}{\texttt{stata-rmaccents}} — Stata package for removing accents from strings
-\item \href{https://datacarpentry.org/shell-economics/}{Introduction to the Command Line for Economics} with Mikl\'os Koren and Andr\'as Vereckei, The Carpentries/ Data Carpentry, 2019. 
-
-\item \href{https://datacarpentry.org/stata-economics/}{Economics with Stata} with Mikl\'os Koren and Andr\'as Vereckei, The Carpentries/ Data Carpentry, 2019. 
-\end{itemize}
 
 % ══════════════════════════════════════════
 \section{Grants \& Awards}
@@ -273,11 +186,73 @@ Analysis}{FROGEE training workshop, 2023}
 \begin{itemize}
 \item \cventry{Horizon 2020: Rescuing Democracy from Political Corruption in Digital Societies}{6M EUR, 2024}
 \item \cventry{Corruption, Intimidation and Whistleblowing, CEU}{5k EUR, 2023}
-\item \cventry{Teaching and Development Grant, CEU}{2K EUR, 2023}
-\item \cventry{Unintended Effects of Legislation, CEU}{ 5k EUR, 2021}
-\item \cventry{New Tools to Fight Corruption, Wallander \& Hedelius Foundation}{1.5M SEK, 2016–2019}
-\item \cventry{Jan Wallanders och Tom Hedelius Grant}{2014–2016}
-\item \cventry{PhD Scholarship, Stockholm School of Economics}{2011–2013}
+\item \cventry{Teaching and Development Grant, CEU}{2k EUR, 2023}
+\item \cventry{Unintended Effects of Legislation, CEU}{5k EUR, 2021}
+\item \cventry{New Tools to Fight Corruption, Wallander \& Hedelius Foundation}{1.5M SEK, 2016--2019}
+\item \cventry{Jan Wallanders och Tom Hedelius Grant}{2014--2016}
+\item \cventry{PhD Scholarship, Stockholm School of Economics}{2011--2013}
+\end{itemize}
+
+
+% ══════════════════════════════════════════
+\section{Teaching}
+% ══════════════════════════════════════════
+
+\begin{itemize}
+\item \cventry{Machine Learning for Natural Language Processing (PhD, MA)}{CEU, 2021--2024}
+\item \cventry{Machine Learning for NLP: Deep Learning (PhD, MA)}{CEU, 2022}
+\item \cventry{Empirical Political Economy (PhD, MA)}{CEU, 2018--2023}
+\item \cventry{Empirical Research (PhD)}{CEU, 2019, 2023}
+\item \cventry{Text Analysis with Python (PhD, MA)}{CEU, 2019}
+\item \cventry{Coding with Python: Programming, Visualization \& Text Analysis (MSc)}{CEU, 2019--2024}
+\item \cventry{Introduction to Python (MSc)}{CEU, 2021--2024}
+\item \cventry{Econometrics 2: Causal Inference (MA)}{CEU, 2018--2024}
+\item \cventry{Time Series Econometrics (MA)}{Stockholm School of Economics, 2012, 2014}
+\item \cventry{Introduction to Microeconomics (BA)}{Stockholm School of Economics, 2012}
+\end{itemize}
+
+% ══════════════════════════════════════════
+\section{Teaching in Workshops \& Summer Schools}
+% ══════════════════════════════════════════
+
+\begin{itemize}
+\item \cventry{From Messy Documents to Structured Data: Text Processing \& Analysis with Python}{Workshops for Ukraine, 2026}
+\item \cventry{Data Sources and Methods for Research and Policy Analysis}{FROGEE Training Workshop, 2023}
+\item \cventry{Stata and Git Workshop for Economists}{EEA Workshop, 2020}
+\item \cventry{Text Analysis with Python for Research Professionals}{Chicago Booth, 2020}
+\item \cventry{Big Data — Graduate Summer Course}{UAB Barcelona, 2017}
+\end{itemize}
+
+% ══════════════════════════════════════════
+\section{Presentations}
+% ══════════════════════════════════════════
+
+\begin{itemize}
+\item \textbf{Seminars:} University of Hamburg (scheduled, 2027), KSE (2026), Newcastle University (2026), Bilkent University (2025), CERGE-EI Prague (2024), Aix-Marseille School of Economics -- AMSE (2024), Linnaeus University (2024), Department of Economics at Vienna University of Economics and Business (2023), Institute for Markets and Strategy at Vienna University of Economics and Business (2023), Center for Economic and Regional Studies Budapest (2023), University of Linz (2023), Bocconi (2020), Collegio Carlo Alberto (2020), MTA-KTI Budapest (2019), JRC Ispra (2019), LMU Munich (2018), IMT Lucca (2018), SSE Riga (2018), University of Vienna (2017), Universitat Aut\`{o}noma de Barcelona (2017), University of Barcelona (2017), University of Alicante (2017), CEU (2017), HEC Montr\'{e}al (2017), UCL (2016), SSE (2016), IFN Stockholm (2016), Gothenburg (2016), IIES (2016), Max Planck Institute Munich (2016), SITE Stockholm (2016), CEMFI (2014--2015)
+
+\item \textbf{Conferences \& Workshops:} WIMFE (scheduled, 2027), BSE Summer Forum (2026), Spagnolo Workshop (2026), Vienna Behavioral Circle (2026), EEA Rotterdam (2024), Women in Political Economy Warwick--St Andrews (2024), Workshop on Economic History -- Uppsala (2024), Economics of Media Bias Cologne (2024), Workshop on Historical Mechanisms of Persistence -- Vienna (2024), Baltic Economic Conference (2024), Econometric Society Winter Meetings (2024, cancelled--visa), CESifo/ifo Junior Workshop on Big Data (2023), Democratic Backsliding and Electoral Autocracies -- SITE Stockholm (2023), EEA Barcelona (2023), Baltic Conference (2023), CenEA (2023), Evidence-Based Policy IHS Vienna (2022), Political Economy of Finance Chicago Booth, EBRD Kiev (2019), Workshop on Labor Economics Vienna (2018), SIOE Columbia (2017), ENTER Jamboree UCL (2017), IPWSD Columbia University (2016), ENTER Jamboree Carlos III (2016), ASWEDE Gothenburg (2016), SUDSWEc Stockholm (2016), Winter Meetings of the Econometric Society (2016), Simposio de la Asociaci\'{o}n Espa\~{n}ola de Econom\'{i}a -- Bilbao (2016), SITE Fighting Corruption Stockholm (2015)
+\end{itemize}
+
+% ══════════════════════════════════════════
+\section{Selected Writing}
+% ══════════════════════════════════════════
+
+\begin{itemize}
+\item \href{https://medium.com/codex}{Overleaf + Git Integration: A Practical Guide}, \textit{CodeX}, 2024
+\item \href{https://towardsdatascience.com}{Event Study Designs: A Beginner's Guide}, \textit{Towards Data Science}, 2024
+\item \href{https://medium.com/train-your-coauthor/the-case-against-stata-5954ace8ab79}{The Case Against Stata for Data Analysis}, \textit{Train Your Coauthor}, 2024
+\item \href{https://medium.com/train-your-coauthor/how-to-improve-your-stata-code-671ca190e3bf}{Tips to Improve Your Stata Code}, \textit{Train Your Coauthor}, 2024
+\item \href{https://medium.com/ceu-economic-threads/coding-what-not-to-do-best-practices-for-data-scraping-and-conversion-e7a07a7bddf8}{What Goes Wrong Before Text Analysis Starts}, \textit{CEU Threads}, 2024
+\end{itemize}
+
+% ══════════════════════════════════════════
+\section{Software}
+% ══════════════════════════════════════════
+
+\begin{itemize}
+\item \href{https://github.com/ariedamuco/stata-rmaccents}{\texttt{stata-rmaccents}} — Stata package for removing accents from strings
+\item \href{https://datacarpentry.org/shell-economics/}{Introduction to the Command Line for Economics} with Mikl\'{o}s Koren and Andr\'{a}s Vereckei, The Carpentries / Data Carpentry, 2019
+\item \href{https://datacarpentry.org/stata-economics/}{Economics with Stata} with Mikl\'{o}s Koren and Andr\'{a}s Vereckei, The Carpentries / Data Carpentry, 2019
 \end{itemize}
 
 % ══════════════════════════════════════════
@@ -285,29 +260,26 @@ Analysis}{FROGEE training workshop, 2023}
 % ══════════════════════════════════════════
 
 \begin{itemize}
-\item \textbf{Referee:} Journal of European Economic Association, Journal of Political Economy: Microeconomics, Journal of Public Economics, Journal of Economic Behavior \& Organization, European Journal of Political Economy, Plos One, Economics of Transition\\
+\item \textbf{Referee:} \textit{Journal of the European Economic Association}, \textit{Journal of Political Economy: Microeconomics}, \textit{Journal of Public Economics}, \textit{Journal of Economic Behavior \& Organization}, \textit{European Journal of Political Economy}, \textit{PLOS ONE}, \textit{Economics of Transition}
 
-\item \textbf{Departmental Service:} Accreditation working groups (AQ Austria standards) for PhD Economics, MA Economics, MA Political Science programs,  MSc Business Analytics and MSc Finance programs, 
-Junior Hiring Committee (2018); MA Recruitment Committee (2018, 2019);
-Junior Research Meetings (2020, 2023); Stata vs R vs Python Debate (2023)\\
+\item \textbf{Departmental Service:} Accreditation working groups (AQ Austria standards) for PhD Economics, MA Economics, MA Political Science, MSc Business Analytics, and MSc Finance programs; Junior Hiring Committee (2018); MA Recruitment Committee (2018, 2019); Junior Research Meetings (2020, 2023); Stata vs. R vs. Python Debate (2023)
 
-\item \textbf{Professional Service:} Women in Political Economy Workshop (co-organizer 2026), Data Editors in Vienna Workshop (co-organizer 2024), Populism Series at CEU (co-organizer 2023), EEA Programme Committee member 2018\\
+\item \textbf{Professional Service:} Women in Political Economy Workshop (co-organizer, 2026); Data Editors in Vienna Workshop (co-organizer, 2024); Populism Series at CEU (co-organizer, 2023); EEA Programme Committee member (2018)
 
-\item \textbf{PhD advising:} Philipp Hilmbauer-Hofmarcher, Oliver Kiss (co-advisor), Marton Fleck (co-advisor), Boldizsar Juhasz\\ 
+\item \textbf{PhD Advising:} Philipp Hilmbauer-Hofmarcher, Oliver Kiss (co-advisor), Marton Fleck (co-advisor), Boldizsar Juhasz
 
-\item \textbf{PhD thesis examiner:} Gy\H{o}z\H{o} Gy\"{o}ngy\"{o}si, Suparna Das, Attila Gaspar, Judit Kreko\\
+\item \textbf{PhD Thesis Examiner:} Gy\H{o}z\H{o} Gy\"{o}ngy\"{o}si, Suparna Das, Attila Gaspar, Judit Kreko
 
-\item \textbf{MA  thesis \& Capstone advisor:} Aleksandra Zinoveva, Glauco Bittencourt, Gayane Gadyan, Maksim Radomskii, 
-Laszlo Szilagyi, Monika Mira Szamohval, Andras Bognar \\
+\item \textbf{MA Thesis \& Capstone Advisor:} Aleksandra Zinoveva, Glauco Bittencourt, Gayane Gadyan, Maksim Radomskii, Laszlo Szilagyi, Monika Mira Szamohval, Andras Bognar
 \end{itemize}
 
 % ══════════════════════════════════════════
-\section{Languages}
+\section{Languages \& Programming}
 % ══════════════════════════════════════════
 
-{\small Albanian (native)\,·\,English (fluent)\,·\,Italian (fluent)\,·\,Spanish (fluent)\,·\,German (basic)\,·\,Portuguese (reading)}
-
-\section{Programming}
-{\small Python\,·\,Stata\,·\,R }
+\begin{itemize}
+\item \textbf{Languages:} Albanian (native) $\cdot$ English (fluent) $\cdot$ Italian (fluent) $\cdot$ Spanish (fluent) $\cdot$ German (basic) $\cdot$ Portuguese (reading)
+\item \textbf{Programming:} Python $\cdot$ Stata $\cdot$ R (intermediate) $\cdot$ GIS
+\end{itemize}
 
 \end{document}
