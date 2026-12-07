@@ -173,7 +173,18 @@
 
     /* ── Bio ── */
     .bio-grid {
-      max-width: 620px;
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) 230px;
+      gap: 2.5rem;
+      align-items: start;
+    }
+
+    .bio-photo {
+      width: 100%;
+      height: auto;
+      display: block;
+      border-radius: 2px;
+      border: 1px solid var(--rule);
     }
 
     .bio-text p {
@@ -481,7 +492,8 @@
         width: 100%;
         padding: 2rem 1.2rem 4rem;
       }
-      .bio-grid { max-width: 100%; }
+      .bio-grid { grid-template-columns: 1fr; gap: 1.5rem; }
+      .bio-photo { max-width: 230px; order: -1; }
       .writing-item { flex-direction: column; gap: 0.2rem; }
     }
   </style>
@@ -554,6 +566,7 @@
             ↓ Curriculum Vitae
           </a>
         </div>
+        <img class="bio-photo" src="photo.jpg" alt="Arieda Muço" width="640" height="862">
       </div>
     </section>
 
